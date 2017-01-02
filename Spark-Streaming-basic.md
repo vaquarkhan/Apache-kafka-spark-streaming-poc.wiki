@@ -12,3 +12,8 @@ First, we create a JavaStreamingContext object, which is the main entry point fo
     // Create a local StreamingContext with two working thread and batch interval of 1 second
     SparkConf conf = new SparkConf().setMaster("local[2]").setAppName("NetworkWordCount");
     JavaStreamingContext jssc = new JavaStreamingContext(conf, Durations.seconds(1));
+
+
+// Create a DStream that will connect to hostname:port, like localhost:9999
+
+     JavaReceiverInputDStream<String> lines = jssc.socketTextStream("localhost", 9999);
