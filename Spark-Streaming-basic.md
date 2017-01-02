@@ -17,3 +17,16 @@ First, we create a JavaStreamingContext object, which is the main entry point fo
 // Create a DStream that will connect to hostname:port, like localhost:9999
 
      JavaReceiverInputDStream<String> lines = jssc.socketTextStream("localhost", 9999);
+
+
+// Split each line into words
+
+       JavaDStream<String> words = lines.flatMap(
+        new FlatMapFunction<String, String>() {
+        @Override public Iterator<String> call(String x) {
+           return Arrays.asList(x.split(" ")).iterator();
+        }
+       });
+
+
+
