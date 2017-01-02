@@ -38,3 +38,5 @@ Note that when these lines are executed, Spark Streaming only sets up the comput
 
 
 http://spark.apache.org/docs/latest/streaming-programming-guide.html#transformations-on-dstreams
+
+http://spark.apache.org/docs/latest/streaming-programming-guide.html#window-operations
