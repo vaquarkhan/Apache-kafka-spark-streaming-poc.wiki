@@ -1,0 +1,14 @@
+First, we create a JavaStreamingContext object, which is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 1 second.
+
+
+
+
+      import org.apache.spark.*;
+      import org.apache.spark.api.java.function.*;
+      import org.apache.spark.streaming.*;
+      import org.apache.spark.streaming.api.java.*;
+      import scala.Tuple2;
+
+    // Create a local StreamingContext with two working thread and batch interval of 1 second
+    SparkConf conf = new SparkConf().setMaster("local[2]").setAppName("NetworkWordCount");
+    JavaStreamingContext jssc = new JavaStreamingContext(conf, Durations.seconds(1));
