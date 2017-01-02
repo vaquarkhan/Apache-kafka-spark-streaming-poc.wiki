@@ -9,3 +9,6 @@ Update VM param
 
 Spark 2.1
 Kafka 0.10
+
+
+* http://data-flair.training/blogs/apache-flink-real-world-use-case-crime-data-analysis-2/
