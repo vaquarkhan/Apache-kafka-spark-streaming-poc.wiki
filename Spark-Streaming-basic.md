@@ -30,3 +30,7 @@ First, we create a JavaStreamingContext object, which is the main entry point fo
 
 
 
+Note that when these lines are executed, Spark Streaming only sets up the computation it will perform after it is started, and no real processing has started yet. To start the processing after all the transformations have been setup, we finally call start method.
+
+    jssc.start();              // Start the computation
+    jssc.awaitTermination();   // Wait for the computation to terminate
