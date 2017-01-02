@@ -34,3 +34,7 @@ Note that when these lines are executed, Spark Streaming only sets up the comput
 
     jssc.start();              // Start the computation
     jssc.awaitTermination();   // Wait for the computation to terminate
+
+
+
+http://spark.apache.org/docs/latest/streaming-programming-guide.html#transformations-on-dstreams
