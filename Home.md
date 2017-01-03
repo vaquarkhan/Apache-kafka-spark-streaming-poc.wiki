@@ -12,3 +12,7 @@ Kafka 0.10
 
 
 * http://data-flair.training/blogs/apache-flink-real-world-use-case-crime-data-analysis-2/
+
+Few Examples 
+
+https://github.com/vaquarkhan/Apache-Spark-reference-apps
